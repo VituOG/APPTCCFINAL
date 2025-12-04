@@ -1,0 +1,23 @@
+node_modules/
+.expo/
+.expo-shared/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# Ignore local keystore properties and generated release keystore
+android/keystore.properties
+android/app/release-keystore.jks
+
+# macOS
+.DS_Store
+
+# Environment
+.env
+.env.local
+

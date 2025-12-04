@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "PulseX",
+    "slug": "pulsex",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1e96c8"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.pulseX.com"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3af4cef2-f013-474e-876a-22c4edf98658"
+      }
+    },
+    "owner": "farias44"
+  }
+}
